@@ -1,4 +1,4 @@
-Compatable: 1.2-x
+Compatable: 1.1.x-x
 ***
 ```yaml
 #MQEasy Config File
