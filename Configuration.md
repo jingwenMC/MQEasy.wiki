@@ -6,7 +6,7 @@ Compatable: 1.1.x-x
 #Identify the config version
 version: 1a
 
-#Built-in ActiveMQ settings
+#Built-in ActiveMQ Broker settings
 broker:
   enable: false
   ipport: 127.0.0.1:61616
