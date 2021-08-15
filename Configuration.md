@@ -1,6 +1,6 @@
 Compatable: 1.2-x
 ***
-```
+```yaml
 #MQEasy Config File
 
 #Identify the config version
