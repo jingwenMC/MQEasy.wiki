@@ -1,4 +1,4 @@
-Compatable: 1.1.x-x
+Compatable: 1.1.x
 ***
 0. Download latest build on https://github.com/jingwenMC/MQEasy/releases/latest
 1. Shutdown BungeeCord
