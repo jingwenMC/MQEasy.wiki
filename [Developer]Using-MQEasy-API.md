@@ -37,7 +37,8 @@ dependencies {
 public class MQEasyListener extends MQEasyPlugin {
     @Override
     public MQEasyPluginInfo getPluginInfo() {
-        //If you are coding on Bukkit, you can just import "top.jingwenmc.mqeasy.api.plugin.BukkitMQEasyPluginInfo" and use "return new BukkitMQEasyPluginInfo(YourPlugin.getInstance());"
+        //If you are coding on Bukkit, you can just import "top.jingwenmc.mqeasy.api.plugin.BukkitMQEasyPluginInfo"
+        //and use "return new BukkitMQEasyPluginInfo(YourPlugin.getInstance());"
         return new MQEasyPluginInfo() {
             @Override
             public String getName() {
