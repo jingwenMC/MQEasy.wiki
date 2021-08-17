@@ -103,3 +103,5 @@ getMQEasyListener().getApi().sendMessageToServerNoReturn("bungee","Hello, MQEasy
 ```
 If you have any question, feel free to open an issue, or contact me by email: `jingwenmc@foxmail.com`.
 ***
+Further Reading:  
+MQEasy Javadoc: https://jingwenmc.github.io/MQEasy/
