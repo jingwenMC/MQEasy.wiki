@@ -2,6 +2,7 @@ Compatable: 1.1.x
 ***
 It's very easy to integrate your plugin into MQEasy.  
 ### 1. Add the dependency 
+[![](https://jitpack.io/v/jingwenMC/MQEasy.svg)](https://jitpack.io/#jingwenMC/MQEasy)  
 Maven:
 ```xml
 <repositories>
