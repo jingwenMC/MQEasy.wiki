@@ -81,7 +81,7 @@ public class MQEasyListener extends MQEasyPlugin {
 }
 
 ``` 
-### 3.Register the listener
+### 3. Register the listener
 ```java
 MQEasyPlugin mqEasyListener = new MQEasyListener();
 
@@ -96,7 +96,7 @@ public MQEasyPlugin getMQEasyListener() {
     return mqEasyListener;
 }
 ```
-### 4.Using MQEasy API to send message
+### 4. Using MQEasy API to send message
 ```java
 getMQEasyListener().getApi().sendMessageToServerNoReturn("bungee","Hello, MQEasy!");
 //More can be found at: https://jingwenmc.github.io/MQEasy/top/jingwenmc/mqeasy/api/MQEasyApi.html
