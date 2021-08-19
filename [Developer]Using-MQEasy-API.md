@@ -18,6 +18,7 @@ Maven:
     <groupId>com.github.jingwenMC</groupId>
     <artifactId>MQEasy</artifactId>
     <version>1.1.4</version>
+    <scope>provided</scope>
 </dependency>
 ```
 Gradle:
@@ -30,7 +31,7 @@ repositories {
 ```groovy
 dependencies {
         //...
-        implementation 'com.github.jingwenMC:MQEasy:1.1.4'
+        compileOnly 'com.github.jingwenMC:MQEasy:1.1.4'
 }
 ```
 ### 2. Create a listener
