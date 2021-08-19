@@ -24,14 +24,14 @@ Maven:
 Gradle:
 ```groovy
 repositories {
-	//...
-	maven { url 'https://jitpack.io' }
+    //...
+    maven { url 'https://jitpack.io' }
 }
 ```
 ```groovy
 dependencies {
-        //...
-        compileOnly 'com.github.jingwenMC:MQEasy:1.1.4'
+    //...
+    compileOnly 'com.github.jingwenMC:MQEasy:1.1.4'
 }
 ```
 ### 2. Create a listener
