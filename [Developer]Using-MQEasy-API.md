@@ -1,4 +1,4 @@
-Compatable: 1.1.x
+Compatable: 2.0.x
 ***
 It's very easy to integrate your plugin into MQEasy.  
 ### 1. Add the dependency 
@@ -17,7 +17,7 @@ Maven:
 <dependency>
     <groupId>com.github.jingwenMC</groupId>
     <artifactId>MQEasy</artifactId>
-    <version>1.1.4</version>
+    <version>2.0.0</version>
     <scope>provided</scope>
 </dependency>
 ```
@@ -31,7 +31,7 @@ repositories {
 ```groovy
 dependencies {
     //...
-    compileOnly 'com.github.jingwenMC:MQEasy:1.1.4'
+    compileOnly 'com.github.jingwenMC:MQEasy:2.0.0'
 }
 ```
 ### 2. Create a listener
@@ -100,7 +100,7 @@ public MQEasyPlugin getMQEasyListener() {
 ```
 ### 4. Using MQEasy API to send message
 ```java
-getMQEasyListener().getApi().sendMessageToServerNoReturn("bungee","Hello, MQEasy!");
+getMQEasyListener().getApi().sendMessageToServerNoReturn("your_server","Hello, MQEasy!");
 //More can be found at: https://jingwenmc.github.io/MQEasy/top/jingwenmc/mqeasy/api/MQEasyApi.html
 ```
 If you have any question, feel free to open an issue, or contact me by email: `jingwenmc@foxmail.com`.
