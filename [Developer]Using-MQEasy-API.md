@@ -17,7 +17,7 @@ Maven:
 <dependency>
     <groupId>com.github.jingwenMC</groupId>
     <artifactId>MQEasy</artifactId>
-    <version>2.0.0</version>
+    <version>v2.0.1</version>
     <scope>provided</scope>
 </dependency>
 ```
@@ -31,7 +31,7 @@ repositories {
 ```groovy
 dependencies {
     //...
-    compileOnly 'com.github.jingwenMC:MQEasy:2.0.0'
+    compileOnly 'com.github.jingwenMC:MQEasy:v2.0.1'
 }
 ```
 ### 2. Create a listener
